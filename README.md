@@ -1,9 +1,3 @@
-<h1 align="center">Hi there 👋</h1>
-
-<p align="center">
-  <b>Senior Software Engineer · Technical Lead · React & TypeScript</b><br/>
-  building web apps for fun and money
-</p>
 
 <p align="center">
   <a href="https://linkedin.com/in/mircea-chira"><img src="https://img.shields.io/badge/LinkedIn-mircea--chira-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -12,9 +6,7 @@
 
 ---
 
-## ⚡ Featured projects
-
-### [Power Grid Operations](https://github.com/mkirashimas/power-grid-operations)
+## Power Grid Operations
 
 <p>
   <a href="https://pgo-web-ttu5xq5tza-uc.a.run.app/"><img src="https://img.shields.io/badge/Live_demo-Google_Cloud_Run-4285F4?style=flat&logo=googlecloud&logoColor=white" alt="Live demo"/></a>
@@ -30,7 +22,7 @@ A power grid operations console built with **TypeScript, React, Next.js App Rout
 - 🧩 Topology node editor
 - 🔗 Linked selection across every view
 
-### [League of Maybes](https://github.com/mkirashimas/league-of-maybes)
+## League of Maybes - the Roster
 
 <p>
   <a href="https://league-of-maybes.web.app"><img src="https://img.shields.io/badge/Live_demo-Firebase_Hosting-FFCA28?style=flat&logo=firebase&logoColor=black" alt="Live demo"/></a>
@@ -121,17 +113,16 @@ A private dating "league manager" PWA built with **TypeScript, React, Material U
 
 ---
 
-## 🏁 Off the keyboard
-
-sports · obstacle course racing · sailing · archery · fitness coaching · firearms · psychology · 
-
----
-
-## 🎓 Education
-
-**Engineering × Business × Psychology × AI**
+### 🎓 Rubbing benches
 
 - 🧠 **PhD in Engineering** *(ongoing)*: an AI system for audience-adaptive web content generation
 - 🧩 **Psychology** (BA): thesis on how AI use affects academic performance
 - 📈 **MBA**, Business Administration and Management
 - 💻 **Computer Science** (B.E.)
+
+---
+
+<p align="center">
+  <a href="https://linkedin.com/in/mircea-chira"><img src="https://img.shields.io/badge/LinkedIn-mircea--chira-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/mircaea"><img src="https://img.shields.io/badge/GitHub-mircaea-181717?style=flat&logo=github&logoColor=white" alt="GitHub mircaea"/></a>
+</p>
